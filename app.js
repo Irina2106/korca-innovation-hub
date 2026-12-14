@@ -132,3 +132,4 @@ $('#eventFilters').addEventListener('click',event=>{const button=event.target.cl
 $('#opportunityFilters').addEventListener('click',event=>{const button=event.target.closest('[data-filter]');if(!button)return;$$('#opportunityFilters [data-filter]').forEach(item=>item.classList.toggle('active',item===button));renderOpportunities(button.dataset.filter)});
 document.addEventListener('keydown',event=>{if(event.key==='Escape')closeModal()});
 const requestedPage=location.hash.replace('#','');if(requestedPage&&$('#page-'+requestedPage))navigate(requestedPage);else renderAll();
+
